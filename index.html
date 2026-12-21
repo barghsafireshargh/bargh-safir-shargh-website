@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
@@ -980,8 +981,178 @@
       border: 0;
       border-radius: 50%;
       background: var(--primary);
-          ```html
+      color: #fff;
+      font-size: 24px;
+      box-shadow: var(--shadow);
+    }
+    .speaker-panel {
+      position: fixed;
+      right: 18px;
+      bottom: 84px;
+      z-index: 121;
+      width: min(370px, calc(100vw - 28px));
+      max-height: min(78vh, 680px);
+      overflow: auto;
+      padding: 16px;
+      border: 2px solid var(--primary);
+      border-radius: 16px;
+      background: var(--surface);
+      color: var(--user-text-color);
+      box-shadow: 0 12px 36px rgba(0,0,0,.25);
+    }
+    .speaker-heading {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .speaker-heading h2 {
+      margin: 0;
+      font-size: 1.15rem;
+    }
+    .speaker-heading button,
+    .speaker-actions button {
+      min-height: 42px;
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 7px 12px;
+      background: var(--surface-soft);
+      color: var(--user-text-color);
+      cursor: pointer;
+    }
+    .speaker-heading button {
+      min-width: 42px;
+      font-size: 1.4rem;
+    }
+    .speaker-help, .speaker-note {
+      color: var(--muted);
+      font-size: .85rem;
+    }
+    .speaker-field {
+      display: grid;
+      gap: 5px;
+      margin-top: 11px;
+    }
+    .speaker-field label { font-weight: 800; }
+    .speaker-field select, .speaker-field input {
+      width: 100%;
+      min-height: 40px;
+    }
+    .speaker-field select {
+      padding: 7px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      background: var(--surface-soft);
+      color: var(--user-text-color);
+    }
+    .speaker-actions {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-top: 14px;
+    }
+    #speakerStatus {
+      min-height: 1.6em;
+      margin: 12px 0 0;
+      font-weight: 700;
+    }
+    .speaker-panel :focus-visible, .speaker-toggle:focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 3px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- نوار بالایی -->
+  <div class="top-line">
+    <div class="container top-line-content">
+      <span>برق سفیر شرق | خدمات تخصصی برق و سیستم‌های حفاظتی</span>
+      <span>
+        تماس:
+        <a href="tel:09902774434" dir="ltr">09902774434</a>
+      </span>
+    </div>
+  </div>
+
+  <!-- سربرگ -->
+  <header class="site-header">
+    <div class="container header-content">
+
+      <a class="brand" href="#home">
+        <span class="brand-mark">⚡</span>
+        <span>برق سفیر شرق</span>
+      </a>
+
+      <nav class="main-nav" aria-label="منوی اصلی">
+        <a href="#home">خانه</a>
+        <a href="#about">درباره ما</a>
+        <a href="#services">خدمات</a>
+        <a href="#order">ثبت سفارش</a>
+        <a href="#consultation">مشاوره</a>
+        <a href="#tracking">پیگیری</a>
+        <a href="#contact">ارتباط با ما</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="btn btn-secondary btn-small" type="button" id="themeToggle">
+          تغییر تم
+        </button>
       </div>
+
+    </div>
+  </header>
+
+  <main>
+
+    <!-- معرفی اصلی -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+
+        <div>
+          <span class="eyebrow" style="color:#f0bd5e">
+            خدمات فنی و مهندسی برق
+          </span>
+
+          <h1>
+            برق سفیر شرق
+            <br>
+            همراه مطمئن پروژه‌های برقی شما
+          </h1>
+
+          <p>
+            اجرای تخصصی پروژه‌های برق ساختمان، اداری، تجاری و صنعتی،
+            نصب و راه‌اندازی تابلو برق، سیستم‌های حفاظتی و خدمات فنی برق
+            با رویکردی حرفه‌ای و مسئولانه.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#order" class="btn btn-accent">
+              ثبت سفارش خدمات
+            </a>
+
+            <a href="#consultation" class="btn btn-secondary">
+              دریافت مشاوره فنی
+            </a>
+
+            <a href="tel:09902774434" class="btn btn-primary">
+              تماس مستقیم
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-panel">
+          <h3>خدمات اصلی مجموعه</h3>
+
+          <ul>
+            <li>اجرای تأسیسات برق از صفر تا صد</li>
+            <li>ساخت، نصب و راه‌اندازی تابلو برق</li>
+            <li>نصب دوربین مداربسته و سیستم حفاظتی</li>
+            <li>نصب و تعمیر آیفون و کولر آبی</li>
+            <li>راه‌اندازی ماشین‌آلات صنعتی</li>
+          </ul>
+        </div>
 
       </div>
     </section>
@@ -1744,7 +1915,8 @@
 <footer class="site-footer">
   <div class="container">
     <div class="footer-grid">
-                <div class="footer-about">
+
+      <div class="footer-about">
         <h3>برق سفیر شرق</h3>
         <p>
           ارائه خدمات فنی و مهندسی برق، اجرای پروژه‌های ساختمانی و صنعتی،
@@ -1794,12 +1966,12 @@
     <button type="button" id="speakerClose" aria-label="بستن پنل سخنگو">×</button>
   </div>
 
-  <p class="speaker-help">این نسخه از صداهای گفتاری در دسترس مرورگر استفاده می‌کند. زبان‌ها و انتخاب جنس صدا به صداهای ارائه‌شده توسط سیستم‌عامل و مرورگر بستگی دارد.</p>
+  <p class="speaker-help">برای شروع پخش آنلاین، یک‌بار دکمه راهنمای ورود یا خواندن صفحه را لمس کنید.</p>
 
   <div class="speaker-field">
     <label for="speakerLanguage">زبان گفتار</label>
     <select id="speakerLanguage">
-      <option value="fa-IR" selected>فارسی</option>
+      <option value="fa">فارسی</option>
       <option value="en">انگلیسی</option>
       <option value="ar">عربی معیار</option>
       <option value="ar-IQ">عربی عراقی (در صورت پشتیبانی موتور)</option>
@@ -1820,14 +1992,14 @@
     <label for="speakerVoice">صدای گوینده</label>
     <select id="speakerVoice">
       <option value="default">صدای پیش‌فرض موتور</option>
-      <option value="female">صدای زن</option>
-      <option value="male">صدای مرد</option>
+      <option value="female">زن (اگر موتور پشتیبانی کند)</option>
+      <option value="male">مرد (اگر موتور پشتیبانی کند)</option>
     </select>
   </div>
 
   <div class="speaker-field">
     <label for="speakerSpeed">سرعت گفتار: <output id="speakerSpeedValue">1×</output></label>
-    <input id="speakerSpeed" type="range" min="0.5" max="2.5" step="0.05" value="1">
+    <input id="speakerSpeed" type="range" min="0.7" max="1.3" step="0.05" value="1">
   </div>
 
   <div class="speaker-actions">
@@ -1841,7 +2013,7 @@
   </div>
 
   <p id="speakerStatus" role="status" aria-live="polite">سخنگو آماده است.</p>
-  <p class="speaker-note">نکته: فایل HTML به‌تنهایی نمی‌تواند صدای فارسی یا صدای زن را به دستگاه اضافه کند. اگر صدای مناسب روی دستگاه موجود نباشد، مرورگر نزدیک‌ترین صدای موجود را انتخاب می‌کند.</p>
+  <p class="speaker-note">صدای آنلاین از Worker دریافت می‌شود. پخش خودکار ممکن است تا اولین تعامل کاربر توسط مرورگر محدود شود. پشتیبانی واقعی از لهجه‌ها به موتور صوتی وابسته است.</p>
 </section>
 
 <button
@@ -1856,190 +2028,357 @@
 
 <script>
 
-(() => {
-  "use strict";
+/* ==========================================
+   برق سفیر شرق
+   بخش ۴ از ۴ - کد اجرایی سایت
+========================================== */
 
-  // این سایت از Worker اصلی برق سفیر شرق استفاده می‌کند.
-  const API_BASE = (window.BARQH_API_BASE || "https://bargh-safir-orders.bargh-safire-shargh.workers.dev").replace(/\/$/, "");
-  const $ = (id) => document.getElementById(id);
-  const CASE_STORAGE_KEY = "barghSafirLastCaseV1";
-  const APPEARANCE_STORAGE_KEY = "barghSafirAppearanceV1";
-  let currentCaseToken = "";
-  let chatLastSignature = "";
-  let chatPollTimer = null;
-  let systemThemeMedia = null;
+"use strict";
 
-  function normalizeDigits(value) {
-    const map = { "۰":"0", "۱":"1", "۲":"2", "۳":"3", "۴":"4", "۵":"5", "۶":"6", "۷":"7", "۸":"8", "۹":"9", "٠":"0", "١":"1", "٢":"2", "٣":"3", "٤":"4", "٥":"5", "٦":"6", "٧":"7", "٨":"8", "٩":"9" };
-    return String(value ?? "").replace(/[۰-۹٠-٩]/g, d => map[d] || d);
+/* ---------- تنظیمات اصلی ---------- */
+
+const API_BASE =
+  "https://bargh-safir-orders.bargh-safire-shargh.workers.dev";
+
+const APPEARANCE_STORAGE_KEY = "barghSafirAppearanceV1";
+const CASE_STORAGE_KEY = "barghSafirCurrentCaseV1";
+
+let currentCaseToken = null;
+let chatPollingTimer = null;
+let chatPollingBusy = false;
+let chatLastSignature = "";
+let systemThemeMedia = null;
+
+/* ---------- ابزارهای عمومی ---------- */
+
+const $ = (id) => document.getElementById(id);
+
+function normalizeDigits(value) {
+  const digits = {
+    "۰": "0", "۱": "1", "۲": "2", "۳": "3", "۴": "4",
+    "۵": "5", "۶": "6", "۷": "7", "۸": "8", "۹": "9",
+    "٠": "0", "١": "1", "٢": "2", "٣": "3", "٤": "4",
+    "٥": "5", "٦": "6", "٧": "7", "٨": "8", "٩": "9"
+  };
+
+  return String(value ?? "").replace(/[۰-۹٠-٩]/g, (digit) => digits[digit]);
+}
+
+function setStatus(element, message, type = "info") {
+  if (!element) return;
+
+  element.textContent = message;
+  element.dataset.status = type;
+  element.setAttribute("role", "status");
+}
+
+function setButtonLoading(button, loading, originalText) {
+  if (!button) return;
+
+  button.disabled = loading;
+  button.textContent = loading ? "لطفاً صبر کنید..." : originalText;
+}
+
+function validPhone(phone) {
+  return /^[0-9+\-\s()]{7,25}$/.test(phone);
+}
+
+function validToken(token) {
+  return /^[a-fA-F0-9]{48}$/.test(String(token || "").trim());
+}
+
+function saveLocal(key, value) {
+  try {
+    localStorage.setItem(key, JSON.stringify(value));
+    return true;
+  } catch (error) {
+    console.warn("ذخیره‌سازی مرورگر انجام نشد:", error);
+    return false;
   }
+}
 
-  function validToken(token) {
-    return /^[a-f0-9]{48}$/i.test(String(token || ""));
+function readLocal(key) {
+  try {
+    const value = localStorage.getItem(key);
+    return value ? JSON.parse(value) : null;
+  } catch (error) {
+    console.warn("خواندن اطلاعات مرورگر انجام نشد:", error);
+    return null;
   }
+}
 
-  function readLocal(key) {
-    try { return JSON.parse(localStorage.getItem(key) || "null"); }
-    catch (_) { return null; }
-  }
+async function apiRequest(path, options = {}) {
+  let response;
 
-  function saveLocal(key, value) {
-    try { localStorage.setItem(key, JSON.stringify(value)); }
-    catch (_) { /* ذخیره‌سازی ممکن است در حالت خصوصی مرورگر غیرفعال باشد. */ }
-  }
-
-  function setStatus(element, message, type = "info") {
-    if (!element) return;
-    element.textContent = message;
-    element.dataset.status = type;
-    element.classList.remove("status-success", "status-error", "status-info");
-    element.classList.add(`status-${type}`);
-  }
-
-  function setButtonLoading(button, loading, originalText = "") {
-    if (!button) return;
-    if (loading) {
-      button.dataset.originalText = originalText || button.textContent;
-      button.disabled = true;
-      button.textContent = "لطفاً صبر کنید...";
-    } else {
-      button.disabled = false;
-      if (button.dataset.originalText) button.textContent = button.dataset.originalText;
-      delete button.dataset.originalText;
-    }
-  }
-
-  async function apiRequest(path, options = {}) {
-    const headers = new Headers(options.headers || {});
-    if (options.body && !headers.has("Content-Type")) headers.set("Content-Type", "application/json");
-    headers.set("Accept", "application/json");
-    let response;
-    try {
-      response = await fetch(API_BASE + path, { ...options, headers, mode: "cors", credentials: "omit" });
-    } catch (_) {
-      throw new Error("ارتباط با سامانه برقرار نشد. اتصال اینترنت و تنظیمات دسترسی Worker را بررسی کنید.");
-    }
-    const type = response.headers.get("content-type") || "";
-    let data = {};
-    if (type.includes("application/json")) {
-      try { data = await response.json(); } catch (_) { data = {}; }
-    } else {
-      const raw = await response.text().catch(() => "");
-      if (raw) data = { message: raw.slice(0, 500) };
-    }
-    if (!response.ok || data.ok === false || data.success === false) {
-      throw new Error(data.error || data.message || `خطای سامانه (${response.status})`);
-    }
-    return data;
-  }
-
-  function showChatPanel() {
-    const panel = $("chatPanel");
-    if (panel) panel.hidden = false;
-  }
-
-  function renderChatMessages(messages) {
-    const log = $("chatlog");
-    if (!log) return;
-    const safeMessages = Array.isArray(messages) ? messages : [];
-    const signature = JSON.stringify(safeMessages.map(m => [m.id, m.sender, m.body || m.message || m.text, m.createdAt || m.created_at]));
-    if (signature === chatLastSignature) return;
-    chatLastSignature = signature;
-    log.replaceChildren();
-    if (!safeMessages.length) {
-      const empty = document.createElement("p");
-      empty.textContent = "هنوز پیامی برای این پرونده ثبت نشده است.";
-      log.appendChild(empty);
-      return;
-    }
-    safeMessages.forEach(item => {
-      const box = document.createElement("div");
-      box.className = "chat-message";
-      const sender = document.createElement("strong");
-      sender.textContent = item.sender === "user" ? "شما" : item.sender === "owner" ? "مدیریت" : item.sender === "assistant" || item.sender === "ai" ? "مشاور" : "پاسخ سامانه";
-      const body = document.createElement("p");
-      body.textContent = item.body || item.message || item.text || "";
-      box.append(sender, body);
-      if (item.createdAt || item.created_at) {
-        const time = document.createElement("small");
-        const date = new Date(item.createdAt || item.created_at);
-        time.textContent = Number.isNaN(date.getTime()) ? "" : date.toLocaleString("fa-IR");
-        box.appendChild(time);
+  try {
+    response = await fetch(API_BASE + path, {
+      ...options,
+      headers: {
+        "Content-Type": "application/json",
+        ...(options.headers || {})
       }
-      log.appendChild(box);
     });
-    log.scrollTop = log.scrollHeight;
+  } catch (error) {
+    throw new Error(
+      "ارتباط با سرور برقرار نشد. اتصال اینترنت و تنظیمات دسترسی سرور را بررسی کنید."
+    );
   }
 
-  async function loadChatMessages() {
-    if (!currentCaseToken) return;
-    const data = await apiRequest(`/api/case/${encodeURIComponent(currentCaseToken)}/messages`, { method: "GET" });
-    renderChatMessages(data.messages);
+  let data;
+
+  try {
+    data = await response.json();
+  } catch (error) {
+    throw new Error("پاسخ سرور قابل خواندن نیست.");
   }
 
-  function startChatPolling() {
-    if (chatPollTimer) window.clearInterval(chatPollTimer);
-    if (!currentCaseToken) return;
-    chatPollTimer = window.setInterval(() => {
-      loadChatMessages().catch(() => { /* خطای لحظه‌ای در نوبت بعدی دوباره بررسی می‌شود. */ });
-    }, 7000);
+  if (!response.ok || data?.ok === false) {
+    throw new Error(
+      data?.error ||
+      data?.message ||
+      `خطای سرور (${response.status})`
+    );
   }
 
-  async function submitCase(config) {
-    const name = $(config.nameId)?.value.trim() || "";
-    const phone = normalizeDigits($(config.phoneId)?.value.trim() || "");
-    const service = $(config.serviceId)?.value.trim() || "";
-    const description = $(config.descriptionId)?.value.trim() || "";
-    const location = config.locationId ? $(config.locationId)?.value.trim() || "" : "";
-    const preferredTime = config.timeId ? $(config.timeId)?.value.trim() || "" : "";
-    const level = config.levelId ? $(config.levelId)?.value || "نامشخص" : "نامشخص";
-    const button = $(config.buttonId);
-    const status = $(config.statusId);
-    if (name.length < 2 || phone.length < 8 || !service || description.length < 4) {
-      setStatus(status, "لطفاً همه اطلاعات ضروری را صحیح و کامل وارد کنید.", "error");
-      return;
+  return data;
+}
+
+/* ---------- نمایش پیام‌های گفت‌وگو ---------- */
+
+function appendChatMessage(sender, message) {
+  const chatlog = $("chatlog");
+  if (!chatlog) return;
+
+  const text = String(message ?? "").trim();
+  if (!text) return;
+
+  const item = document.createElement("div");
+  item.className = "chat-message";
+
+  const senderLabel = document.createElement("strong");
+  senderLabel.textContent =
+    sender === "user" ? "شما" :
+    sender === "assistant" || sender === "ai" ? "مشاور" :
+    sender === "owner" ? "مدیریت" :
+    "پیام";
+
+  const messageText = document.createElement("p");
+  messageText.textContent = text;
+
+  item.append(senderLabel, messageText);
+  chatlog.appendChild(item);
+
+  chatlog.scrollTop = chatlog.scrollHeight;
+}
+
+function showChatPanel() {
+  const panel = $("chatPanel");
+  if (!panel) return;
+
+  panel.hidden = false;
+  panel.classList.add("active");
+}
+
+function stopChatPolling() {
+  if (chatPollingTimer !== null) {
+    clearInterval(chatPollingTimer);
+    chatPollingTimer = null;
+  }
+}
+
+async function loadChatMessages() {
+  if (!currentCaseToken || chatPollingBusy) return;
+
+  chatPollingBusy = true;
+
+  try {
+    const data = await apiRequest(
+      `/api/case/${encodeURIComponent(currentCaseToken)}/messages`,
+      { method: "GET" }
+    );
+
+    const messages = Array.isArray(data.messages) ? data.messages : [];
+
+    const signature = messages.map((item) => [
+      item.sender || "",
+      item.created_at || "",
+      item.body || ""
+    ].join("|")).join("||");
+
+    if (signature !== chatLastSignature) {
+      const chatlog = $("chatlog");
+
+      if (chatlog) {
+        chatlog.replaceChildren();
+
+        messages.forEach((item) => {
+          appendChatMessage(
+            item.sender || "message",
+            item.body || item.message || item.text || ""
+          );
+        });
+      }
+
+      chatLastSignature = signature;
     }
-    const originalText = button?.textContent || "ارسال درخواست";
-    setButtonLoading(button, true, originalText);
-    setStatus(status, "در حال ارسال درخواست به سامانه...", "info");
-    try {
-      const payload = {
-        kind: config.kind,
+  } catch (error) {
+    console.warn("دریافت پیام‌ها:", error.message);
+  } finally {
+    chatPollingBusy = false;
+  }
+}
+
+function startChatPolling() {
+  stopChatPolling();
+
+  if (!currentCaseToken) return;
+
+  loadChatMessages();
+
+  chatPollingTimer = setInterval(() => {
+    if (!document.hidden) {
+      loadChatMessages();
+    }
+  }, 15000);
+}
+
+document.addEventListener("visibilitychange", () => {
+  if (document.hidden) {
+    stopChatPolling();
+  } else if (currentCaseToken) {
+    startChatPolling();
+  }
+});
+
+/* ---------- ثبت سفارش و مشاوره ---------- */
+
+async function submitCase(form, config) {
+  const statusElement = $(config.statusId);
+  const submitButton = $(config.buttonId);
+
+  const originalButtonText = submitButton
+    ? submitButton.textContent
+    : "ارسال";
+
+  const name = $(config.nameId)?.value.trim() || "";
+  const phone = normalizeDigits(
+    $(config.phoneId)?.value.trim() || ""
+  );
+
+  const service = $(config.serviceId)?.value.trim() || "";
+  let description = $(config.descriptionId)?.value.trim() || "";
+
+  if (!name || !phone || !service || description.length < 4) {
+    setStatus(
+      statusElement,
+      "لطفاً تمام فیلدهای ضروری را کامل کنید و توضیحات کافی بنویسید.",
+      "error"
+    );
+    return;
+  }
+
+  if (!validPhone(phone)) {
+    setStatus(statusElement, "شماره تماس واردشده معتبر نیست.", "error");
+    return;
+  }
+
+  if (config.locationId) {
+    const location = $(config.locationId)?.value.trim() || "";
+    if (location) {
+      description += "\n\nموقعیت پروژه: " + location;
+    }
+  }
+
+  if (config.timeId) {
+    const preferredTime = $(config.timeId)?.value.trim() || "";
+    if (preferredTime) {
+      description += "\nزمان پیشنهادی: " + preferredTime;
+    }
+  }
+
+  if (config.levelId) {
+    const level = $(config.levelId)?.value.trim() || "";
+    if (level) {
+      description += "\nسطح آشنایی فنی: " + level;
+    }
+  }
+
+  setButtonLoading(submitButton, true, originalButtonText);
+  setStatus(statusElement, "در حال ارسال درخواست...", "info");
+
+  try {
+    const data = await apiRequest("/api/cases", {
+      method: "POST",
+      body: JSON.stringify({
         name,
         phone,
         service,
         description,
-        location,
-        preferredTime,
-        level,
-        source: "website"
-      };
-      const data = await apiRequest("/api/cases", { method: "POST", body: JSON.stringify(payload) });
-      const token = data.token || data.caseToken || data.case_token || data.trackingCode || data.tracking_code || data.case?.token || "";
-      if (token && validToken(normalizeDigits(token))) {
-        currentCaseToken = normalizeDigits(token).toLowerCase();
-        chatLastSignature = "";
-        saveLocal(CASE_STORAGE_KEY, { token: currentCaseToken, createdAt: new Date().toISOString() });
-        if ($("trackingCode")) $("trackingCode").value = currentCaseToken;
-        showChatPanel();
-        startChatPolling();
-      }
-      const reference = token ? ` کد پیگیری: ${token}` : "";
-      setStatus(status, (data.message || "درخواست شما با موفقیت به سامانه ارسال شد.") + reference, "success");
-      $(config.formId)?.reset();
-    } catch (error) {
-      setStatus(status, error.message || "ثبت درخواست انجام نشد.", "error");
-    } finally {
-      setButtonLoading(button, false, originalText);
-    }
-  }
+        kind: config.kind
+      })
+    });
 
-  // فرم‌های ثبت سفارش و مشاوره از یک مسیر مشترک و قابل نگهداری استفاده می‌کنند.
-  $("orderForm")?.addEventListener("submit", event => {
+    if (!data.token || !validToken(data.token)) {
+      throw new Error(
+        "درخواست ارسال شد، اما کد پیگیری معتبر از سرور دریافت نشد. لطفاً با مجموعه تماس بگیرید."
+      );
+    }
+
+    currentCaseToken = data.token;
+    chatLastSignature = "";
+
+    saveLocal(CASE_STORAGE_KEY, {
+      token: data.token,
+      createdAt: new Date().toISOString()
+    });
+
+    const successMessage =
+      "درخواست شما با موفقیت ثبت شد.\n" +
+      "کد پیگیری: " + data.token +
+      "\nاین کد را برای پیگیری‌های بعدی نگهداری کنید.";
+
+    setStatus(statusElement, successMessage, "success");
+
+    showChatPanel();
+
+    if ($("trackingCode")) {
+      $("trackingCode").value = data.token;
+    }
+
+    if (data.answer) {
+      appendChatMessage("assistant", data.answer);
+    }
+
+    startChatPolling();
+
+    form.reset();
+
+    const trackingSection = $("tracking");
+    if (trackingSection) {
+      trackingSection.scrollIntoView({
+        behavior: "smooth",
+        block: "center"
+      });
+    }
+  } catch (error) {
+    setStatus(
+      statusElement,
+      error.message || "ثبت درخواست انجام نشد. دوباره تلاش کنید.",
+      "error"
+    );
+  } finally {
+    setButtonLoading(submitButton, false, originalButtonText);
+  }
+}
+
+const orderForm = $("orderForm");
+
+if (orderForm) {
+  orderForm.addEventListener("submit", (event) => {
     event.preventDefault();
-    submitCase({
+
+    submitCase(orderForm, {
       kind: "order",
-      formId: "orderForm",
       nameId: "orderName",
       phoneId: "orderPhone",
       serviceId: "orderService",
@@ -2050,12 +2389,16 @@
       statusId: "orderStatus"
     });
   });
+}
 
-  $("consultForm")?.addEventListener("submit", event => {
+const consultForm = $("consultForm");
+
+if (consultForm) {
+  consultForm.addEventListener("submit", (event) => {
     event.preventDefault();
-    submitCase({
+
+    submitCase(consultForm, {
       kind: "consultation",
-      formId: "consultForm",
       nameId: "consultName",
       phoneId: "consultPhone",
       serviceId: "consultSubject",
@@ -2065,6 +2408,7 @@
       statusId: "consultStatus"
     });
   });
+}
 
 /* ---------- پیگیری درخواست ---------- */
 
@@ -2258,7 +2602,8 @@ function applyTheme(theme) {
 
 function applyAppearance(settings) {
   const fontSize = Number(settings.fontSize);
-    const safeFontSize =
+
+  const safeFontSize =
     Number.isFinite(fontSize) && fontSize >= 14 && fontSize <= 24
       ? fontSize
       : defaultAppearance.fontSize;
@@ -2507,6 +2852,7 @@ if (currentCaseToken) {
 
 console.log("سامانه وب برق سفیر شرق آماده اجراست.");
 
+
 /* ---------- سخنگوی آنلاین ---------- */
 (() => {
   const panel = $("siteSpeaker");
@@ -2514,9 +2860,11 @@ console.log("سامانه وب برق سفیر شرق آماده اجراست.")
   if (!panel || !toggle) return;
 
   const status = $("speakerStatus");
-  let currentUtterance = null;
+  let currentAudio = null;
+  let currentObjectUrl = null;
   let lastSpokenText = "";
   let requestSequence = 0;
+  let userActivatedAudio = false;
   let autoReadEnabled = false;
   let lastFocusText = "";
 
@@ -2526,8 +2874,15 @@ console.log("سامانه وب برق سفیر شرق آماده اجراست.")
 
   function stopSpeaker() {
     requestSequence++;
-    if ("speechSynthesis" in window) window.speechSynthesis.cancel();
-    currentUtterance = null;
+    if (currentAudio) {
+      currentAudio.pause();
+      currentAudio.src = "";
+      currentAudio = null;
+    }
+    if (currentObjectUrl) {
+      URL.revokeObjectURL(currentObjectUrl);
+      currentObjectUrl = null;
+    }
   }
 
   function extractPageText() {
@@ -2548,85 +2903,64 @@ console.log("سامانه وب برق سفیر شرق آماده اجراست.")
       "";
   }
 
-  function languageMatches(voice, language) {
-    const wanted = String(language || "fa-IR").toLowerCase();
-    const actual = String(voice.lang || "").toLowerCase();
-    return actual === wanted || actual.split("-")[0] === wanted.split("-")[0];
-  }
-
-  function genderMatches(voice, gender) {
-    const name = String(voice.name || "").toLowerCase();
-    const female = /\bfemale\b|\bwoman\b|zira|susan|samantha|victoria|karen|moira|tessa|aria|jenny|sonia|heera/i.test(name);
-    const male = /\bmale\b|\bman\b|david|mark|guy|daniel|alex|james|george|ryan|fred|rishi/i.test(name);
-    if (gender === "female") return female && !male;
-    if (gender === "male") return male && !female;
-    return true;
-  }
-
-  function chooseVoice(language, gender) {
-    if (!("speechSynthesis" in window)) return { voice: null, exactGender: false };
-    const voices = window.speechSynthesis.getVoices() || [];
-    const languageVoices = voices.filter(v => languageMatches(v, language));
-    const pool = languageVoices.length ? languageVoices : voices;
-    const genderVoice = pool.find(v => genderMatches(v, gender));
-    const preferred = genderVoice || pool.find(v => v.default) || pool[0] || null;
-    return { voice: preferred, exactGender: !!genderVoice };
-  }
-
-  function speak(text) {
+  async function speak(text) {
     const cleanText = String(text || "").replace(/\s+/g, " ").trim().slice(0, 10000);
     if (!cleanText) {
       setSpeakerStatus("متنی برای خواندن پیدا نشد.");
-      return;
-    }
-    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
-      setSpeakerStatus("مرورگر شما از قابلیت گفتار پشتیبانی نمی‌کند.");
       return;
     }
 
     lastSpokenText = cleanText;
     stopSpeaker();
     const sequence = requestSequence;
-    const speed = Math.min(2.5, Math.max(0.5, Number($("speakerSpeed")?.value || 1)));
-    const language = $("speakerLanguage")?.value || "fa-IR";
-    const gender = $("speakerVoice")?.value || "default";
-    const selected = chooseVoice(language, gender);
-    const utterance = new SpeechSynthesisUtterance(cleanText);
-    utterance.lang = language;
-    utterance.rate = speed;
-    if (selected.voice) utterance.voice = selected.voice;
-    currentUtterance = utterance;
+    setSpeakerStatus("در حال دریافت صدای آنلاین...");
 
-    utterance.onstart = () => {
-      if (sequence === requestSequence) {
-        const genderLabel = gender === "default" ? "پیش‌فرض" : (selected.exactGender ? (gender === "female" ? "زن" : "مرد") : "نزدیک‌ترین صدای موجود");
-        setSpeakerStatus("در حال خواندن با سرعت " + speed.toFixed(2) + " برابر؛ " + genderLabel + (selected.voice ? "؛ " + selected.voice.name : ""));
+    try {
+      const response = await fetch(API_BASE + "/api/tts", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          text: cleanText,
+          language: $("speakerLanguage")?.value || "fa",
+          voice: $("speakerVoice")?.value || "default",
+          speed: Number($("speakerSpeed")?.value || 1)
+        })
+      });
+
+      if (!response.ok) {
+        let message = "سرویس صوتی هنوز در Worker راه‌اندازی نشده است.";
+        try {
+          const data = await response.json();
+          message = data.error || data.message || message;
+        } catch (_) {}
+        throw new Error(message);
       }
-    };
-    utterance.onend = () => {
-      if (sequence === requestSequence) {
-        currentUtterance = null;
+
+      const type = response.headers.get("content-type") || "";
+      if (!type.startsWith("audio/")) {
+        throw new Error("پاسخ سرویس صوتی فایل صوتی معتبر نیست.");
+      }
+
+      const blob = await response.blob();
+      if (sequence !== requestSequence) return;
+
+      currentObjectUrl = URL.createObjectURL(blob);
+      currentAudio = new Audio(currentObjectUrl);
+      currentAudio.playbackRate = 1;
+
+      currentAudio.addEventListener("ended", () => {
         setSpeakerStatus("خواندن متن تمام شد.");
-      }
-    };
-    utterance.onerror = (event) => {
-      if (sequence === requestSequence) {
-        currentUtterance = null;
-        setSpeakerStatus("خطای پخش گفتار: " + (event.error || "نامشخص"));
-      }
-    };
+        if (currentObjectUrl) URL.revokeObjectURL(currentObjectUrl);
+        currentObjectUrl = null;
+        currentAudio = null;
+      }, { once: true });
 
-    const voicesReady = window.speechSynthesis.getVoices();
-    if (!voicesReady.length) {
-      window.speechSynthesis.onvoiceschanged = () => {
-        if (sequence !== requestSequence) return;
-        const refreshed = chooseVoice(language, gender);
-        if (refreshed.voice) utterance.voice = refreshed.voice;
-        window.speechSynthesis.onvoiceschanged = null;
-      };
+      await currentAudio.play();
+      userActivatedAudio = true;
+      setSpeakerStatus("در حال خواندن...");
+    } catch (error) {
+      setSpeakerStatus(error.message || "ارتباط با موتور صوتی برقرار نشد.");
     }
-    setSpeakerStatus("در حال آماده‌سازی گفتار...");
-    window.speechSynthesis.speak(utterance);
   }
 
   toggle.addEventListener("click", () => {
@@ -2642,31 +2976,35 @@ console.log("سامانه وب برق سفیر شرق آماده اجراست.")
   });
 
   $("speakerWelcome")?.addEventListener("click", () => {
+    userActivatedAudio = true;
     autoReadEnabled = true;
     speak("به وب‌سایت برق سفیر شرق خوش آمدید. برای ثبت سفارش خدمات، دریافت مشاوره فنی، پیگیری پرونده یا ارتباط با مجموعه از منوی سایت استفاده کنید. سخنگوی سایت آماده راهنمایی شماست.");
   });
 
   $("speakerReadAll")?.addEventListener("click", () => {
+    userActivatedAudio = true;
     autoReadEnabled = true;
     speak(extractPageText());
   });
 
   $("speakerReadFocus")?.addEventListener("click", () => {
+    userActivatedAudio = true;
     const text = focusedText(document.activeElement);
     speak(text);
   });
 
   $("speakerPause")?.addEventListener("click", () => {
-    if ("speechSynthesis" in window && window.speechSynthesis.speaking) {
-      window.speechSynthesis.pause();
-      setSpeakerStatus("خواندن مکث شد.");
-    }
+    if (currentAudio) currentAudio.pause();
+    setSpeakerStatus("پخش مکث شد.");
   });
 
-  $("speakerResume")?.addEventListener("click", () => {
-    if ("speechSynthesis" in window && window.speechSynthesis.paused) {
-      window.speechSynthesis.resume();
+  $("speakerResume")?.addEventListener("click", async () => {
+    if (!currentAudio) return;
+    try {
+      await currentAudio.play();
       setSpeakerStatus("ادامه خواندن...");
+    } catch (_) {
+      setSpeakerStatus("برای ادامه پخش، دوباره دکمه ادامه را بزنید.");
     }
   });
 
@@ -2680,8 +3018,8 @@ console.log("سامانه وب برق سفیر شرق آماده اجراست.")
   });
 
   $("speakerSpeed")?.addEventListener("input", event => {
-    const value = Math.min(2.5, Math.max(0.5, Number(event.target.value)));
-    $("speakerSpeedValue").textContent = value.toFixed(2) + "×";
+    $("speakerSpeedValue").textContent = Number(event.target.value).toFixed(2) + "×";
+    // Speed is sent to the server for synthesis; playback rate remains natural.
   });
 
   // Smart focus reading: only after explicit activation, and never reads the speaker controls.
@@ -2719,8 +3057,6 @@ console.log("سامانه وب برق سفیر شرق آماده اجراست.")
 })();
 
 /* پایان کد اجرایی */
-})();
-
 </script>
 </body>
 </html>
