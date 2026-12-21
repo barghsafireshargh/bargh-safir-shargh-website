@@ -1,1404 +1,25 @@
-<!DOCTYPE html>
-<html lang="fa" dir="rtl">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="برق سفیر شرق؛ خدمات تخصصی برق ساختمان، صنعتی، تجاری، تابلو برق و سیستم‌های حفاظتی.">
-  <meta name="theme-color" content="#10243a">
-  <title>برق سفیر شرق | خدمات فنی و مهندسی برق</title>
-
-  <style>
-    /* =====================================
-       1. رنگ‌ها و تنظیمات اصلی
-    ===================================== */
-
-    :root {
-      --user-font-size: 16px;
-      --user-font-family: Tahoma, Arial, sans-serif;
-      --user-text-color: #243247;
-      --user-bg-color: #f3f6fa;
-
-      --primary: #087e8b;
-      --primary-dark: #075c68;
-      --secondary: #10243a;
-      --accent: #f0a629;
-      --success: #16834b;
-      --danger: #c83d48;
-
-      --surface: #ffffff;
-      --surface-soft: #edf3f7;
-      --border: #dce4ec;
-      --muted: #68788b;
-      --header-bg: rgba(255,255,255,.96);
-      --footer-bg: #10243a;
-      --footer-text: #ffffff;
-
-      --shadow: 0 8px 28px rgba(22,42,65,.09);
-      --radius: 16px;
-      --radius-small: 10px;
-      --container: 1160px;
-    }
-
-    body.dark {
-      --user-text-color: #e5edf6;
-      --user-bg-color: #101923;
-
-      --surface: #192634;
-      --surface-soft: #213243;
-      --border: #344657;
-      --muted: #b0bfce;
-      --header-bg: rgba(20,33,46,.97);
-      --footer-bg: #0a1119;
-      --footer-text: #edf4fa;
-
-      --shadow: 0 8px 28px rgba(0,0,0,.24);
-    }
-
-    * {
-      box-sizing: border-box;
-    }
-
-    html {
-      scroll-behavior: smooth;
-      font-size: var(--user-font-size);
-      scroll-padding-top: 90px;
-    }
-
-    body {
-      margin: 0;
-      padding: 0;
-      font-family: var(--user-font-family);
-      font-size: 1rem;
-      line-height: 1.9;
-      color: var(--user-text-color);
-      background: var(--user-bg-color);
-      transition:
-        background-color .25s ease,
-        color .25s ease;
-    }
-
-    button,
-    input,
-    select,
-    textarea {
-      font: inherit;
-    }
-
-    button,
-    a {
-      -webkit-tap-highlight-color: transparent;
-    }
-
-    button {
-      cursor: pointer;
-    }
-
-    a {
-      color: var(--primary);
-      text-decoration: none;
-    }
-
-    a:hover {
-      text-decoration: underline;
-    }
-
-    img {
-      max-width: 100%;
-      height: auto;
-    }
-
-    [hidden] {
-      display: none !important;
-    }
-
-    .container {
-      width: min(94%, var(--container));
-      margin-inline: auto;
-    }
-
-    .section {
-      padding: 72px 0;
-    }
-
-    .section-heading {
-      text-align: center;
-      max-width: 760px;
-      margin: 0 auto 38px;
-    }
-
-    .section-heading h2 {
-      margin: 8px 0;
-      color: var(--user-text-color);
-      font-size: 2rem;
-    }
-
-    .section-heading p {
-      color: var(--muted);
-      margin: 0;
-    }
-
-    .eyebrow {
-      display: inline-block;
-      color: var(--primary);
-      font-weight: 800;
-      font-size: .9rem;
-    }
-
-    /* =====================================
-       2. نوار بالا و سربرگ
-    ===================================== */
-
-    .top-line {
-      background: var(--secondary);
-      color: #fff;
-      padding: 7px 0;
-      font-size: .85rem;
+```css
+      flex-direction: column;
     }
 
     .top-line-content {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 8px 20px;
-    }
-
-    .top-line a {
-      color: #fff;
-    }
-
-    .site-header {
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      background: var(--header-bg);
-      border-bottom: 1px solid var(--border);
-      backdrop-filter: blur(12px);
-    }
-
-    .header-content {
-      min-height: 76px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 20px;
-    }
-
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      color: var(--user-text-color);
-      font-weight: 900;
-      font-size: 1.25rem;
-    }
-
-    .brand-mark {
-      width: 46px;
-      height: 46px;
-      border-radius: 14px;
-      background: var(--primary);
-      color: #fff;
-      display: grid;
-      place-items: center;
-      font-size: 1.5rem;
-    }
-
-    .main-nav {
-      display: flex;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 18px;
-    }
-
-    .main-nav a {
-      color: var(--user-text-color);
-      font-size: .92rem;
-      font-weight: 700;
-    }
-
-    .header-actions {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-
-    /* =====================================
-       3. دکمه‌ها
-    ===================================== */
-
-    .btn {
-      display: inline-flex;
-      align-items: center;
       justify-content: center;
-      gap: 8px;
-      min-height: 44px;
-      padding: 9px 18px;
-      border: 1px solid transparent;
-      border-radius: var(--radius-small);
-      font-weight: 800;
       text-align: center;
-      transition: .2s ease;
-      cursor: pointer;
     }
 
-    .btn:hover {
-      transform: translateY(-2px);
-      text-decoration: none;
+    .hero-actions .btn {
+      width: 100%;
     }
-
-    .btn:disabled {
-      opacity: .6;
-      cursor: not-allowed;
-      transform: none;
-    }
-
-    .btn-primary {
-      background: var(--primary);
-      color: #fff;
-    }
-
-    .btn-primary:hover {
-      background: var(--primary-dark);
-      color: #fff;
-    }
-
-    .btn-secondary {
-      background: var(--surface-soft);
-      border-color: var(--border);
-      color: var(--user-text-color);
-    }
-
-    .btn-danger {
-      background: var(--danger);
-      color: #fff;
-    }
-
-    .btn-accent {
-      background: var(--accent);
-      color: #1b2530;
-    }
-
-    .btn-small {
-      min-height: 36px;
-      padding: 5px 12px;
-      font-size: .85rem;
-    }
-
-    /* =====================================
-       4. بخش معرفی اصلی
-    ===================================== */
-
-    .hero {
-      position: relative;
-      overflow: hidden;
-      padding: 88px 0;
-      background:
-        radial-gradient(circle at 15% 20%, rgba(8,126,139,.25), transparent 35%),
-        linear-gradient(135deg, #10243a, #174b60);
-      color: #fff;
-    }
-
-    .hero-grid {
-      display: grid;
-      grid-template-columns: 1.25fr .75fr;
-      align-items: center;
-      gap: 42px;
-    }
-
-    .hero h1 {
-      font-size: clamp(2rem, 5vw, 3.4rem);
-      line-height: 1.5;
-      margin: 0 0 16px;
-    }
-
-    .hero p {
-      color: #e0edf5;
-      font-size: 1.08rem;
-      max-width: 680px;
-    }
-
-    .hero-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      margin-top: 25px;
-    }
-
-    .hero-panel {
-      background: rgba(255,255,255,.1);
-      border: 1px solid rgba(255,255,255,.2);
-      border-radius: 24px;
-      padding: 30px;
-      backdrop-filter: blur(8px);
-    }
-
-    .hero-panel h3 {
-      margin-top: 0;
-      font-size: 1.35rem;
-    }
-
-    .hero-panel ul {
-      padding-right: 20px;
-      margin-bottom: 0;
-    }
-
-    .hero-panel li {
-      margin: 8px 0;
-      color: #edf5fa;
-    }
-
-    /* =====================================
-       5. کارت‌های سریع
-    ===================================== */
-
-    .quick-section {
-      margin-top: -28px;
-      position: relative;
-      z-index: 2;
-    }
-
-    .quick-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 15px;
-    }
-
-    .quick-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      box-shadow: var(--shadow);
-      border-radius: var(--radius);
-      padding: 20px;
-      text-align: center;
-      color: var(--user-text-color);
-    }
-
-    .quick-card .quick-icon {
-      display: block;
-      font-size: 2rem;
-      margin-bottom: 8px;
-    }
-
-    .quick-card h3 {
-      font-size: 1rem;
-      margin: 5px 0;
-    }
-
-    .quick-card p {
-      color: var(--muted);
-      font-size: .88rem;
-      margin: 0;
-    }
-
-    /* =====================================
-       6. کارت‌ها و بخش‌های عمومی
-    ===================================== */
 
     .content-card,
-    .service-card,
-    .technical-card,
-    .process-card,
-    .contact-card,
-    .faq-item,
     .form-card,
     .chat-panel,
-    .tracking-card,
-    .social-card {
-      background: var(--surface);
-      color: var(--user-text-color);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      box-shadow: var(--shadow);
-    }
-
-    .content-card {
-      padding: 28px;
-    }
-
-    .about-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 25px;
-      align-items: stretch;
-    }
-
-    .about-features {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 12px;
-    }
-
-    .feature-item {
-      background: var(--surface-soft);
-      border-radius: var(--radius-small);
-      padding: 16px;
-    }
-
-    .feature-item strong {
-      display: block;
-      color: var(--primary);
-    }
-
-    /* =====================================
-       7. خدمات
-    ===================================== */
-
-    .services-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 18px;
-    }
-
-    .service-card {
-      padding: 22px;
-      transition: transform .2s ease, border-color .2s ease;
-    }
-
-    .service-card:hover {
-      transform: translateY(-4px);
-      border-color: var(--primary);
-    }
-
-    .service-icon {
-      width: 54px;
-      height: 54px;
-      display: grid;
-      place-items: center;
-      border-radius: 15px;
-      background: var(--surface-soft);
-      color: var(--primary);
-      font-size: 1.7rem;
-    }
-
-    .service-card h3 {
-      margin: 13px 0 7px;
-      font-size: 1.1rem;
-    }
-
-    .service-card p {
-      color: var(--muted);
-    }
-          margin: 0;
-      font-size: .93rem;
-    }
-
-    /* =====================================
-       8. خدمات تخصصی و روند کار
-    ===================================== */
-
-    .technical-grid,
-    .process-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 18px;
-    }
-
-    .technical-card,
-    .process-card {
-      padding: 22px;
-    }
-
-    .technical-card h3,
-    .process-card h3 {
-      margin-top: 0;
-    }
-
-    .technical-card p,
-    .process-card p {
-      color: var(--muted);
-      margin-bottom: 0;
-    }
-
-    .process-number {
-      width: 42px;
-      height: 42px;
-      display: grid;
-      place-items: center;
-      border-radius: 50%;
-      background: var(--primary);
-      color: #fff;
-      font-weight: 900;
-      margin-bottom: 12px;
-    }
-
-    /* =====================================
-       9. فرم‌ها
-    ===================================== */
-
-    .forms-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 22px;
-      align-items: start;
-    }
-
-    .form-card {
-      padding: 25px;
-    }
-
-    .form-card h3 {
-      margin-top: 0;
-      font-size: 1.35rem;
-    }
-
-    .form-description {
-      color: var(--muted);
-      font-size: .92rem;
-    }
-
-    .form-group {
-      margin-bottom: 16px;
-    }
-
-    .form-group label {
-      display: block;
-      margin-bottom: 7px;
-      font-weight: 800;
-      font-size: .92rem;
-    }
-
-    .form-control {
-      width: 100%;
-      min-height: 46px;
-      border: 1px solid var(--border);
-      border-radius: var(--radius-small);
-      padding: 10px 13px;
-      color: var(--user-text-color);
-      background: var(--surface-soft);
-      outline: none;
-      transition: border-color .2s ease, box-shadow .2s ease;
-    }
-
-    .form-control:focus {
-      border-color: var(--primary);
-      box-shadow: 0 0 0 3px rgba(8,126,139,.13);
-    }
-
-    textarea.form-control {
-      min-height: 125px;
-      resize: vertical;
-    }
-
-    .form-status {
-      margin-top: 14px;
-      padding: 10px 12px;
-      border-radius: var(--radius-small);
-      background: var(--surface-soft);
-      color: var(--user-text-color);
-      overflow-wrap: anywhere;
-      white-space: pre-wrap;
-      font-size: .9rem;
-    }
-
-    /* =====================================
-       10. چت و پیگیری
-    ===================================== */
-
-    .chat-panel,
     .tracking-card {
-      padding: 24px;
+      padding: 18px;
     }
-
-    .chatlog {
-      max-height: 350px;
-      overflow-y: auto;
-      padding: 12px;
-      margin: 15px 0;
-      border: 1px solid var(--border);
-      border-radius: var(--radius-small);
-      background: var(--surface-soft);
-    }
-
-    .chat-message {
-      padding: 12px;
-      margin-bottom: 10px;
-      border-radius: var(--radius-small);
-      background: var(--surface);
-      overflow-wrap: anywhere;
-    }
-
-    .chat-message:last-child {
-      margin-bottom: 0;
-    }
-
-    .chat-message strong {
-      color: var(--primary);
-    }
-
-    .chat-message p {
-      white-space: pre-wrap;
-      margin: 5px 0;
-    }
-
-    .chat-message small {
-      color: var(--muted);
-    }
-
-    .chat-reply-form {
-      display: flex;
-      gap: 10px;
-      align-items: stretch;
-    }
-
-    .chat-reply-form .form-control {
-      flex: 1;
-    }
-
-    .tracking-result {
-      margin-top: 18px;
-      padding: 16px;
-      background: var(--surface-soft);
-      border-radius: var(--radius-small);
-      overflow-wrap: anywhere;
-    }
-
-    /* =====================================
-       11. سوالات متداول
-    ===================================== */
-
-    .faq-list {
-      display: grid;
-      gap: 12px;
-      max-width: 900px;
-      margin: auto;
-    }
-
-    .faq-item {
-      padding: 16px 20px;
-    }
-
-    .faq-item summary {
-      cursor: pointer;
-      font-weight: 800;
-    }
-
-    .faq-item p {
-      color: var(--muted);
-      margin-bottom: 0;
-    }
-
-    /* =====================================
-       12. گفت‌وگو، پیگیری و تماس
-    ===================================== */
-
-    .contact-grid,
-    .social-grid {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 18px;
-    }
-
-    .contact-card,
-    .social-card {
-      display: block;
-      padding: 24px;
-      text-align: center;
-      text-decoration: none;
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      background: var(--surface);
-      box-shadow: var(--shadow);
-    }
-
-    .contact-card,
-    .social-card {
-      padding: 24px;
-      text-align: center;
-    }
-
-    .contact-icon,
-    .social-icon {
-      display: block;
-      font-size: 2rem;
-      margin-bottom: 8px;
-    }
-
-    .contact-card h3,
-    .social-card h3 {
-      margin: 5px 0;
-    }
-
-    .contact-card p,
-    .social-card p {
-      color: var(--muted);
-    }
-
-    .contact-card a,
-    .social-card a {
-      font-weight: 800;
-      overflow-wrap: anywhere;
-    }
-
-    /* =====================================
-       13. تنظیمات ظاهر سایت
-    ===================================== */
-
-    .appearance-section {
-      padding: 45px 0;
-      background: var(--surface-soft);
-    }
-
-    .appearance-panel {
-      padding: 25px;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      box-shadow: var(--shadow);
-    }
-
-    .appearance-panel h2 {
-      margin-top: 0;
-    }
-
-    .appearance-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 18px;
-    }
-
-    .appearance-control {
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-    }
-
-    .appearance-control label {
-      font-weight: 800;
-      font-size: .92rem;
-    }
-
-    .appearance-control input[type="color"] {
-      width: 100%;
-      height: 46px;
-      border: 1px solid var(--border);
-      border-radius: var(--radius-small);
-      background: var(--surface);
-      cursor: pointer;
-      padding: 4px;
-    }
-
-    .appearance-control input[type="range"] {
-      width: 100%;
-      accent-color: var(--primary);
-    }
-
-    .appearance-control select {
-      width: 100%;
-    }
-
-    .appearance-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-top: 20px;
-    }
-
-    .font-size-value {
-      color: var(--primary);
-      font-weight: 900;
-    }
-
-    /* =====================================
-       14. فوتر
-    ===================================== */
-
-    .site-footer {
-      background: var(--footer-bg);
-      color: var(--footer-text);
-      padding: 48px 0 18px;
-    }
-
-    .footer-grid {
-      display: grid;
-      grid-template-columns: 1.4fr 1fr 1fr;
-      gap: 30px;
-    }
-
-    .footer-grid {
-      display: grid;
-      grid-template-columns: 1.4fr 1fr 1fr;
-      gap: 30px;
-    }
-
-    .form-status[data-status="success"] { color: var(--success); }
-    .form-status[data-status="error"] { color: var(--danger); }
-    .form-status[data-status="info"] { color: var(--muted); }
-    .tracking-message { padding: 10px 0; border-bottom: 1px solid var(--border); }
-    .tracking-message p { white-space: pre-wrap; }
-
-    .site-footer h2,
-    .site-footer h3 {
-      color: #fff;
-    }
-
-    .site-footer p {
-      color: #d2deea;
-    }
-
-    .footer-links,
-    .footer-contact {
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-    }
-
-    .site-footer a {
-      color: #dbeaf4;
-    }
-
-    .footer-bottom {
-      border-top: 1px solid rgba(255,255,255,.17);
-      margin-top: 30px;
-      padding-top: 15px;
-      display: flex;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 8px;
-      font-size: .85rem;
-    }
-
-    /* =====================================
-       15. دکمه بازگشت به بالا
-    ===================================== */
-
-    .back-to-top {
-      opacity: 0;
-      visibility: hidden;
-      pointer-events: none;
-      transform: translateY(8px);
-      transition: opacity .2s ease, transform .2s ease, visibility .2s ease;
-      position: fixed;
-      bottom: 20px;
-      left: 20px;
-      z-index: 90;
-      width: 48px;
-      height: 48px;
-      border: 0;
-      border-radius: 50%;
-      background: var(--primary);
-      color: #fff;
-      font-size: 1.5rem;
-      box-shadow: var(--shadow);
-    }
-
-    .back-to-top.visible {
-      opacity: 1;
-      visibility: visible;
-      pointer-events: auto;
-      transform: translateY(0);
-    }
-
-    /* =====================================
-       16. واکنش‌گرایی
-    ===================================== */
-
-    @media (max-width: 900px) {
-      .hero-grid,
-      .about-grid,
-      .forms-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .quick-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
-
-      .services-grid,
-      .technical-grid,
-      .process-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
-
-      .appearance-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
-
-      .main-nav {
-        gap: 10px;
-      }
-    }
-
-    @media (max-width: 600px) {
-      .section {
-        padding: 48px 0;
-      }
-
-      .header-content {
-        flex-wrap: wrap;
-        padding: 12px 0;
-      }
-
-      .main-nav {
-        width: 100%;
-        order: 3;
-        justify-content: center;
-        padding: 8px 0;
-      }
-
-      .header-actions {
-        margin-right: auto;
-      }
-
-      .hero {
-        padding: 55px 0;
-      }
-
-      .quick-grid,
-      .services-grid,
-      .technical-grid,
-      .process-grid,
-      .contact-grid,
-      .social-grid,
-      .appearance-grid,
-      .footer-grid {
-        grid-template-columns: 1fr;
-      }
-
-      .about-features {
-        grid-template-columns: 1fr 1fr;
-      }
-            .chat-reply-form {
-        flex-direction: column;
-      }
-
-      .top-line-content,
-      .footer-bottom {
-        flex-direction: column;
-        align-items: center;
-        text-align: center;
-      }
-
-      .hero-actions {
-        flex-direction: column;
-      }
-
-      .hero-actions .btn {
-        width: 100%;
-      }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      *,
-      *::before,
-      *::after {
-        scroll-behavior: auto !important;
-        transition-duration: .01ms !important;
-        animation-duration: .01ms !important;
-      }
-    }
-
-    /* ===== روشنایی مستقل و سخنگوی دسترس‌پذیری ===== */
-    body {
-      --site-brightness: 1;
-    }
-    body::after {
-      content: "";
-      position: fixed;
-      inset: 0;
-      z-index: 80;
-      pointer-events: none;
-      background: #000;
-      opacity: var(--brightness-dim, 0);
-    }
-    body.brightness-up::after {
-      background: #fff;
-      opacity: var(--brightness-light, 0);
-      mix-blend-mode: screen;
-    }
-    .speaker-toggle {
-      position: fixed;
-      right: 18px;
-      bottom: 18px;
-      z-index: 120;
-      width: 56px;
-      height: 56px;
-      border: 0;
-      border-radius: 50%;
-      background: var(--primary);
-      color: #fff;
-      font-size: 24px;
-      box-shadow: var(--shadow);
-    }
-    .speaker-panel {
-      position: fixed;
-      right: 18px;
-      bottom: 84px;
-      z-index: 121;
-      width: min(370px, calc(100vw - 28px));
-      max-height: min(78vh, 680px);
-      overflow: auto;
-      padding: 16px;
-      border: 2px solid var(--primary);
-      border-radius: 16px;
-      background: var(--surface);
-      color: var(--user-text-color);
-      box-shadow: 0 12px 36px rgba(0,0,0,.25);
-    }
-    .speaker-heading {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 12px;
-    }
-    .speaker-heading h2 {
-      margin: 0;
-      font-size: 1.15rem;
-    }
-    .speaker-heading button,
-    .speaker-actions button {
-      min-height: 42px;
-      border: 1px solid var(--border);
-      border-radius: 9px;
-      padding: 7px 12px;
-      background: var(--surface-soft);
-      color: var(--user-text-color);
-      cursor: pointer;
-    }
-    .speaker-heading button {
-      min-width: 42px;
-      font-size: 1.4rem;
-    }
-    .speaker-help, .speaker-note {
-      color: var(--muted);
-      font-size: .85rem;
-    }
-    .speaker-field {
-      display: grid;
-      gap: 5px;
-      margin-top: 11px;
-    }
-    .speaker-field label { font-weight: 800; }
-    .speaker-field select, .speaker-field input {
-      width: 100%;
-      min-height: 40px;
-    }
-    .speaker-field select {
-      padding: 7px;
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      background: var(--surface-soft);
-      color: var(--user-text-color);
-    }
-    .speaker-actions {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 8px;
-      margin-top: 14px;
-    }
-    #speakerStatus {
-      min-height: 1.6em;
-      margin: 12px 0 0;
-      font-weight: 700;
-    }
-    .speaker-panel :focus-visible, .speaker-toggle:focus-visible {
-      outline: 3px solid var(--accent);
-      outline-offset: 3px;
-    }
-  </style>
-</head>
-
-<body>
-
-  <!-- نوار بالایی -->
-  <div class="top-line">
-    <div class="container top-line-content">
-      <span>برق سفیر شرق | خدمات تخصصی برق و سیستم‌های حفاظتی</span>
-      <span>
-        تماس:
-        <a href="tel:09902774434" dir="ltr">09902774434</a>
-      </span>
-    </div>
-  </div>
-
-  <!-- سربرگ -->
-  <header class="site-header">
-    <div class="container header-content">
-
-      <a class="brand" href="#home">
-        <span class="brand-mark">⚡</span>
-        <span>برق سفیر شرق</span>
-      </a>
-
-      <nav class="main-nav" aria-label="منوی اصلی">
-        <a href="#home">خانه</a>
-        <a href="#about">درباره ما</a>
-        <a href="#services">خدمات</a>
-        <a href="#order">ثبت سفارش</a>
-        <a href="#consultation">مشاوره</a>
-        <a href="#tracking">پیگیری</a>
-        <a href="#contact">ارتباط با ما</a>
-      </nav>
-
-      <div class="header-actions">
-        <button class="btn btn-secondary btn-small" type="button" id="themeToggle">
-          تغییر تم
-        </button>
-      </div>
-
-    </div>
-  </header>
-
-  <main>
-
-    <!-- معرفی اصلی -->
-    <section class="hero" id="home">
-      <div class="container hero-grid">
-
-        <div>
-          <span class="eyebrow" style="color:#f0bd5e">
-            خدمات فنی و مهندسی برق
-          </span>
-
-          <h1>
-            برق سفیر شرق
-            <br>
-            همراه مطمئن پروژه‌های برقی شما
-          </h1>
-
-          <p>
-            اجرای تخصصی پروژه‌های برق ساختمان، اداری، تجاری و صنعتی،
-            نصب و راه‌اندازی تابلو برق، سیستم‌های حفاظتی و خدمات فنی برق
-            با رویکردی حرفه‌ای و مسئولانه.
-          </p>
-
-          <div class="hero-actions">
-            <a href="#order" class="btn btn-accent">
-              ثبت سفارش خدمات
-            </a>
-
-            <a href="#consultation" class="btn btn-secondary">
-              دریافت مشاوره فنی
-            </a>
-
-            <a href="tel:09902774434" class="btn btn-primary">
-              تماس مستقیم
-            </a>
-          </div>
-        </div>
-
-        <div class="hero-panel">
-          <h3>خدمات اصلی مجموعه</h3>
-
-          <ul>
-            <li>اجرای تأسیسات برق از صفر تا صد</li>
-            <li>ساخت، نصب و راه‌اندازی تابلو برق</li>
-            <li>نصب دوربین مداربسته و سیستم حفاظتی</li>
-            <li>نصب و تعمیر آیفون و کولر آبی</li>
-            <li>راه‌اندازی ماشین‌آلات صنعتی</li>
-          </ul>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- دسترسی سریع -->
-    <section class="quick-section">
-      <div class="container quick-grid">
-
-        <a href="#order" class="quick-card">
-          <span class="quick-icon">📝</span>
-          <h3>ثبت سفارش</h3>
-          <p>ثبت درخواست خدمات</p>
-        </a>
-
-        <a href="#consultation" class="quick-card">
-          <span class="quick-icon">💡</span>
-          <h3>مشاوره فنی</h3>
-          <p>طرح مشکل و دریافت راهنمایی</p>
-        </a>
-
-        <a href="#tracking" class="quick-card">
-          <span class="quick-icon">🔎</span>
-          <h3>پیگیری پرونده</h3>
-          <p>مشاهده پیام‌های درخواست</p>
-        </a>
-
-        <a href="#contact" class="quick-card">
-          <span class="quick-icon">☎</span>
-          <h3>ارتباط با ما</h3>
-          <p>راه‌های تماس با مجموعه</p>
-        </a>
-
-      </div>
-    </section>
-
-    <!-- درباره ما -->
-    <section class="section" id="about">
-      <div class="container">
-
-        <div class="section-heading">
-          <span class="eyebrow">درباره مجموعه</span>
-          <h2>برق سفیر شرق</h2>
-          <p>
-            خدمات تخصصی برق با تمرکز بر کیفیت اجرا، ایمنی و رضایت مشتری
-          </p>
-                  </div>
-
-        <div class="about-grid">
-
-          <div class="content-card">
-            <h3>معرفی مجموعه</h3>
-
-            <p>
-              برق سفیر شرق در زمینه خدمات فنی و مهندسی برق،
-              اجرای پروژه‌های ساختمانی، تجاری، اداری و صنعتی
-              و نصب سیستم‌های حفاظتی فعالیت می‌کند.
-            </p>
-
-            <p>
-              هدف ما ارائه خدمات اصولی، بررسی دقیق نیاز مشتری،
-              انتخاب راهکار مناسب و اجرای مسئولانه پروژه‌هاست.
-            </p>
-
-            <a href="#order" class="btn btn-primary">
-              درخواست خدمات
-            </a>
-          </div>
-
-          <div class="content-card">
-            <h3>ویژگی‌های کاری ما</h3>
-
-            <div class="about-features">
-
-              <div class="feature-item">
-                <strong>اجرای تخصصی</strong>
-                <span>متناسب با نوع پروژه</span>
-              </div>
-
-              <div class="feature-item">
-                <strong>ایمنی</strong>
-                <span>توجه به اصول فنی</span>
-              </div>
-
-              <div class="feature-item">
-                <strong>مشاوره</strong>
-                <span>بررسی نیاز مشتری</span>
-              </div>
-
-              <div class="feature-item">
-                <strong>پشتیبانی</strong>
-                <span>پیگیری درخواست‌ها</span>
-              </div>
-
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- خدمات -->
-    <section class="section" id="services">
-      <div class="container">
-
-        <div class="section-heading">
-          <span class="eyebrow">خدمات ما</span>
-          <h2>خدمات فنی و مهندسی برق</h2>
-          <p>از پروژه‌های کوچک تا اجرای تأسیسات و تجهیزات صنعتی</p>
-        </div>
-
-        <div class="services-grid">
-
-          <article class="service-card">
-            <div class="service-icon">🏠</div>
-            <h3>برق ساختمان</h3>
-            <p>
-              اجرای سیم‌کشی و تأسیسات برق ساختمان‌های مسکونی،
-              اداری و تجاری، از مرحله زیرساخت تا نصب تجهیزات.
-            </p>
-          </article>
-
-          <article class="service-card">
-            <div class="service-icon">🏭</div>
-            <h3>برق صنعتی</h3>
-            <p>
-              اجرای تأسیسات برق صنعتی، کابل‌کشی، نصب تجهیزات،
-              عیب‌یابی و راه‌اندازی مدارهای صنعتی.
-            </p>
-          </article>
-
-          <article class="service-card">
-            <div class="service-icon">⚙</div>
-            <h3>تابلو برق</h3>
-            <p>
-              طراحی، مونتاژ، نصب و راه‌اندازی تابلوهای برق
-              ساختمان، تجاری، اداری و صنعتی.
-            </p>
-          </article>
-
-          <article class="service-card">
-            <div class="service-icon">📹</div>
-            <h3>دوربین مداربسته</h3>
-            <p>
-              اجرای زیرساخت، نصب و راه‌اندازی سیستم‌های
-              نظارت تصویری و تجهیزات مرتبط.
-            </p>
-          </article>
-
-          <article class="service-card">
-            <div class="service-icon">🚨</div>
-            <h3>اعلام حریق و دزدگیر</h3>
-            <p>
-              اجرای سیم‌کشی، نصب و راه‌اندازی سیستم‌های
-              اعلام حریق و اعلام سرقت.
-            </p>
-          </article>
-
-          <article class="service-card">
-            <div class="service-icon">🔔</div>
-            <h3>آیفون تصویری و صوتی</h3>
-            <p>
-              نصب، سیم‌کشی، تعمیر و عیب‌یابی انواع آیفون
-              صوتی و تصویری.
-            </p>
-          </article>
-
-          <article class="service-card">
-            <div class="service-icon">❄</div>
-            <h3>کولر آبی</h3>
-            <p>
-              نصب و راه‌اندازی تجهیزات برقی کولر آبی،
-              سیم‌کشی و عیب‌یابی مدارهای مربوطه.
-            </p>
-          </article>
-
-          <article class="service-card">
-            <div class="service-icon">🔧</div>
-            <h3>ماشین‌آلات صنعتی</h3>
-            <p>
-              نصب، مونتاژ، برق‌رسانی و راه‌اندازی تجهیزات
-              و ماشین‌آلات صنعتی.
-            </p>
-          </article>
-
-          <article class="service-card">
-            <div class="service-icon">⚡</div>
-            <h3>عیب‌یابی و تعمیرات برق</h3>
-            <p>
-              بررسی و عیب‌یابی تخصصی سیستم‌های برق
-              ساختمان و تجهیزات صنعتی.
-            </p>
-          </article>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- خدمات تخصصی -->
-    <section class="section" id="technical">
-      <div class="container">
-
-        <div class="section-heading">
-          <span class="eyebrow">توانمندی‌ها</span>
-          <h2>اجرای پروژه‌های تخصصی</h2>
-          <p>ارائه راهکار متناسب با نیاز هر پروژه</p>
-        </div>
-
-        <div class="technical-grid">
-
-          <article class="technical-card">
-            <h3>طراحی و مونتاژ تابلو</h3>
+  }
+</style>
+```html
             <p>
               بررسی نقشه‌ها، انتخاب تجهیزات مناسب،
               مونتاژ و اجرای تابلوهای برق.
@@ -1919,7 +540,7 @@
       <div class="footer-links">
                 <h3>دسترسی سریع</h3>
         <a href="#home">صفحه اصلی</a>
-        <a href="#services">خدمات ما</a>
+                <a href="#services">خدمات ما</a>
         <a href="#order">ثبت سفارش</a>
         <a href="#consultation">مشاوره</a>
         <a href="#tracking">پیگیری درخواست</a>
@@ -1958,7 +579,7 @@
     <button type="button" id="speakerClose" aria-label="بستن پنل سخنگو">×</button>
   </div>
 
-  <p class="speaker-help">برای شروع پخش آنلاین، یک‌بار دکمه راهنمای ورود یا خواندن صفحه را لمس کنید.</p>
+  <p class="speaker-help">برای شروع خواندن، یکی از دکمه‌های راهنما یا خواندن صفحه را انتخاب کنید.</p>
 
   <div class="speaker-field">
     <label for="speakerLanguage">زبان گفتار</label>
@@ -2005,7 +626,7 @@
   </div>
 
   <p id="speakerStatus" role="status" aria-live="polite">سخنگو آماده است.</p>
-  <p class="speaker-note">صدای آنلاین از Worker دریافت می‌شود. پخش خودکار ممکن است تا اولین تعامل کاربر توسط مرورگر محدود شود. پشتیبانی واقعی از لهجه‌ها به موتور صوتی وابسته است.</p>
+  <p class="speaker-note">گفتار با موتور صوتی مرورگر اجرا می‌شود. زبان‌ها و صداهای قابل انتخاب به صداهای نصب‌شده روی دستگاه و پشتیبانی مرورگر بستگی دارند.</p>
 </section>
 
 <button
@@ -2152,6 +773,8 @@
     const phone = normalizeDigits($(config.phoneId)?.value.trim() || "");
     const service = $(config.serviceId)?.value.trim() || "";
     const description = $(config.descriptionId)?.value.trim() || "";
+    const location = config.locationId ? $(config.locationId)?.value.trim() || "" : "";
+    const preferredTime = config.timeId ? $(config.timeId)?.value.trim() || "" : "";
     const level = config.levelId ? $(config.levelId)?.value || "نامشخص" : "نامشخص";
     const button = $(config.buttonId);
     const status = $(config.statusId);
@@ -2163,7 +786,17 @@
     setButtonLoading(button, true, originalText);
     setStatus(status, "در حال ارسال درخواست به سامانه...", "info");
     try {
-      const payload = { kind: config.kind, name, phone, service, description, level, source: "website" };
+      const payload = {
+        kind: config.kind,
+        name,
+        phone,
+        service,
+        description,
+        location,
+        preferredTime,
+        level,
+        source: "website"
+      };
       const data = await apiRequest("/api/cases", { method: "POST", body: JSON.stringify(payload) });
       const token = data.token || data.caseToken || data.case_token || data.trackingCode || data.tracking_code || data.case?.token || "";
       if (token && validToken(normalizeDigits(token))) {
@@ -2187,7 +820,18 @@
   // فرم‌های ثبت سفارش و مشاوره از یک مسیر مشترک و قابل نگهداری استفاده می‌کنند.
   $("orderForm")?.addEventListener("submit", event => {
     event.preventDefault();
-    submitCase({ kind: "order", formId: "orderForm", nameId: "orderName", phoneId: "orderPhone", serviceId: "orderService", descriptionId: "orderDescription", buttonId: "orderSubmit", statusId: "orderStatus" });
+    submitCase({
+      kind: "order",
+      formId: "orderForm",
+      nameId: "orderName",
+      phoneId: "orderPhone",
+      serviceId: "orderService",
+      descriptionId: "orderDescription",
+      locationId: "orderLocation",
+      timeId: "orderTime",
+      buttonId: "orderSubmit",
+      statusId: "orderStatus"
+    });
   });
 
   $("consultForm")?.addEventListener("submit", event => {
@@ -2669,8 +1313,10 @@ console.log("سامانه وب برق سفیر شرق آماده اجراست.")
     requestSequence++;
     if (currentAudio) {
       currentAudio.pause();
-      currentAudio.src = "";
       currentAudio = null;
+    }
+    if ("speechSynthesis" in window) {
+      window.speechSynthesis.cancel();
     }
     if (currentObjectUrl) {
       URL.revokeObjectURL(currentObjectUrl);
@@ -2705,54 +1351,56 @@ console.log("سامانه وب برق سفیر شرق آماده اجراست.")
 
     lastSpokenText = cleanText;
     stopSpeaker();
-    const sequence = requestSequence;
-    setSpeakerStatus("در حال دریافت صدای آنلاین...");
+
+    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+      setSpeakerStatus("مرورگر شما از قابلیت گفتار پشتیبانی نمی‌کند.");
+      return;
+    }
+
+    const language = $("speakerLanguage")?.value || "fa";
+    const utterance = new SpeechSynthesisUtterance(cleanText);
+    utterance.lang = language;
+    utterance.rate = Number($("speakerSpeed")?.value || 1);
+    utterance.pitch = 1;
+
+    const availableVoices = window.speechSynthesis.getVoices();
+    const matchingVoices = availableVoices.filter(voice =>
+      voice.lang.toLowerCase().startsWith(language.toLowerCase())
+    );
+    const requestedVoice = $("speakerVoice")?.value || "default";
+
+    if (matchingVoices.length) {
+      let selectedVoice = matchingVoices[0];
+      if (requestedVoice === "female") {
+        selectedVoice =
+          matchingVoices.find(v => /female|woman|zira|sara|samantha|google.*female/i.test(v.name)) ||
+          matchingVoices[0];
+      } else if (requestedVoice === "male") {
+        selectedVoice =
+          matchingVoices.find(v => /male|man|david|mark|google.*male/i.test(v.name)) ||
+          matchingVoices[0];
+      }
+      utterance.voice = selectedVoice;
+    }
+
+    utterance.onstart = () => setSpeakerStatus("در حال خواندن متن...");
+    utterance.onend = () => setSpeakerStatus("خواندن متن تمام شد.");
+    utterance.onerror = event => {
+      if (event.error !== "canceled" && event.error !== "interrupted") {
+        setSpeakerStatus("پخش گفتار انجام نشد؛ صدای زبان انتخاب‌شده ممکن است روی دستگاه نصب نباشد.");
+      }
+    };
 
     try {
-      const response = await fetch(API_BASE + "/api/tts", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({
-          text: cleanText,
-          language: $("speakerLanguage")?.value || "fa",
-          voice: $("speakerVoice")?.value || "default",
-          speed: Number($("speakerSpeed")?.value || 1)
-        })
-      });
-
-      if (!response.ok) {
-        let message = "سرویس صوتی هنوز در Worker راه‌اندازی نشده است.";
-        try {
-          const data = await response.json();
-          message = data.error || data.message || message;
-        } catch (_) {}
-        throw new Error(message);
-      }
-
-      const type = response.headers.get("content-type") || "";
-      if (!type.startsWith("audio/")) {
-        throw new Error("پاسخ سرویس صوتی فایل صوتی معتبر نیست.");
-      }
-
-      const blob = await response.blob();
-      if (sequence !== requestSequence) return;
-
-      currentObjectUrl = URL.createObjectURL(blob);
-      currentAudio = new Audio(currentObjectUrl);
-      currentAudio.playbackRate = 1;
-
-      currentAudio.addEventListener("ended", () => {
-        setSpeakerStatus("خواندن متن تمام شد.");
-        if (currentObjectUrl) URL.revokeObjectURL(currentObjectUrl);
-        currentObjectUrl = null;
-        currentAudio = null;
-      }, { once: true });
-
-      await currentAudio.play();
-      userActivatedAudio = true;
-      setSpeakerStatus("در حال خواندن...");
-    } catch (error) {
-      setSpeakerStatus(error.message || "ارتباط با موتور صوتی برقرار نشد.");
+      window.speechSynthesis.cancel();
+      window.speechSynthesis.speak(utterance);
+      currentAudio = {
+        pause: () => window.speechSynthesis.pause(),
+        play: () => window.speechSynthesis.resume()
+      };
+      setSpeakerStatus("درخواست خواندن به موتور گفتار مرورگر ارسال شد.");
+    } catch (_) {
+      setSpeakerStatus("امکان اجرای موتور گفتار در این مرورگر وجود ندارد.");
     }
   }
 
@@ -2854,3 +1502,5 @@ console.log("سامانه وب برق سفیر شرق آماده اجراست.")
 </script>
 </body>
 </html>
+</head>
+<body>
